@@ -12,6 +12,8 @@ Full step-by-step tutorial: **https://getprojects.org/how-to-build-mcp-server-py
 
 > Built for BTech, MCA and MTech students who want a modern, explainable final-year or mini project, and for anyone learning how to build an MCP server in Python.
 
+![Architecture of the StudyOps MCP server](docs/screenshots/architecture.png)
+
 ## Features
 
 - 12 tools: `add_note`, `list_notes`, `search_notes`, `read_note`, `skills_catalog`, `delete_note`, `clear_subject`, `audit_log`, `start_study_report`, `get_task`, `cancel_task`, `list_tasks`
@@ -95,6 +97,12 @@ With Claude Code: `claude mcp add studyops -- python -m studyops_mcp` (run it fr
   [user] accept {"type_title": "ACID properties", "understood": true}
   delete_note -> {"deleted": true, "title": "ACID properties"}
 ```
+
+![Elicitation confirmation forms before delete_note](docs/screenshots/elicitation-confirmation-demo.png)
+
+![Background task polled with tasks/get](docs/screenshots/background-tasks-demo.png)
+
+![52 pytest tests passing](docs/screenshots/pytest-52-passed.png)
 
 ## Add your own skill
 
