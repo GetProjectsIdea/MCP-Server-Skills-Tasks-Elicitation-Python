@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "studyops": {
+      "command": "python",
+      "args": ["-m", "studyops_mcp", "--data-dir", "~/.studyops"],
+      "cwd": "/path/to/MCP-Server-Skills-Tasks-Elicitation-Python"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "studyops-mcp"
+version = "1.0.0"
+description = "How to build an MCP server in Python with the official MCP SDK: Skills over MCP (SKILL.md playbooks), background Tasks and Elicitation confirmation forms before destructive tools."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Pardeep Patel" }]
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24"]
+
+[project.scripts]
+studyops-mcp = "studyops_mcp.__main__:main"
+
+[project.urls]
+Homepage = "https://getprojects.org/how-to-build-mcp-server-python/"
+Source = "https://github.com/GetProjectsIdea/MCP-Server-Skills-Tasks-Elicitation-Python"
+
+[tool.setuptools]
+packages = ["studyops_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
